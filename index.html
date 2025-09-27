@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="أحمد سعيد إبراهيم علي - ملف شخصي كمحلل بيانات حر">
+  <title data-i18n="meta.title">أحمد سعيد | محلل بيانات حر</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #6C63FF;
+      --secondary: #FF9800;
+      --bg-light: #FFFFFF;
+      --bg-section: #F5F5F5;
+      --text-dark: #212121;
+      --text-body: #424242;
+    }
+    * {margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+    body {background:var(--bg-light);color:var(--text-body);line-height:1.6;transition: all 0.25s ease;}
+    header, section {padding:60px 20px;max-width:1100px;margin:auto;}
+    header {display:flex;align-items:center;justify-content:space-between;background:var(--bg-section);border-radius:12px;flex-wrap:wrap;}
+    nav {background:var(--primary);padding:10px 20px;position:sticky;top:0;z-index:1000;}
+    nav ul {display:flex;list-style:none;justify-content:center;gap:20px;}
+    nav ul li a {color:white;text-decoration:none;font-weight:bold;transition:color 0.2s;}
+    nav ul li a:hover {color:var(--secondary);}
+    .hero-text {flex:1;padding-inline-end:20px;}
+    .hero-text h1 {font-size:2.4rem;color:var(--text-dark);}
+    .hero-text h2 {font-size:1.1rem;color:var(--primary);margin:10px 0;}
+    .hero-text p {margin-bottom:20px;}
+    .btn {display:inline-block;padding:10px 16px;background:var(--primary);color:white;border-radius:8px;text-decoration:none;cursor:pointer;border:none;transition:opacity 0.2s;}
+    .btn:hover {opacity:0.9;}
+    .btn + .btn {margin-inline-start:8px;}
+    .hero-img {flex:0 0 300px;text-align:center;}
+    .hero-img img {max-width:300px;border-radius:50%;border:4px solid var(--primary);}
+    h2.section-title {color:var(--text-dark);margin-bottom:20px;text-align:center;font-size:1.8rem;}
+    .skills, .projects, .achievements, .contact {background:var(--bg-section);border-radius:12px;padding:30px;margin-bottom:40px;box-shadow:0 2px 8px rgba(0,0,0,0.05);}
+    .skills-grid, .projects-container, .certificates-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+    .card {background:white;border-radius:10px;padding:18px;box-shadow:0 2px 6px rgba(0,0,0,0.1);}
+    .card h3 {color:var(--primary);margin-bottom:8px;font-size:1.05rem;}
+    .project-card img {width:100%;border-radius:8px;margin-top:10px;transition:transform 0.2s;cursor:pointer;}
+    .project-card img:hover {transform:scale(1.02);}
+    .contact p, .contact a {text-align:center;display:block;margin:6px 0;}
+    footer {text-align:center;padding:20px;font-size:0.9rem;color:#777;}
+    .whatsapp-btn {position: fixed;bottom: 20px;right: 20px;background: #25D366;color: white;padding: 12px 18px;border-radius: 999px;font-weight:600;text-decoration: none;box-shadow: 0 2px 6px rgba(0,0,0,0.2);}
+    .social-icons {display:flex;justify-content:center;gap:15px;margin-top:15px;}
+    .social-icons a {color:var(--primary);font-size:1.5rem;transition:transform 0.2s,color 0.2s;}
+    .social-icons a:hover {color:var(--secondary);transform:scale(1.2);}
+    .fixed-icons {position:fixed;left:20px;top:40%;display:flex;flex-direction:column;gap:15px;z-index:1000;}
+    .fixed-icons a {color:var(--primary);font-size:1.6rem;background:white;padding:10px;border-radius:50%;box-shadow:0 2px 6px rgba(0,0,0,0.2);transition:transform 0.2s,color 0.2s;}
+    .fixed-icons a:hover {color:var(--secondary);transform:scale(1.2);}
+    @media (max-width:700px) {
+      header {padding:30px 10px;}
+      .hero-text h1 {font-size:1.9rem;}
+      .hero-img {margin-top:20px;flex-basis:100%;}
+      .fixed-icons {display:none;}
+    }
+  
+.fixed-icons {
+  position: fixed;
+  left: 20px;
+  top: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 1000;
+}
+
+.fixed-icons a {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: white;
+  font-size: 1.4rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.fixed-icons a:hover {
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.fixed-icons .email { background: #EA4335; }
+.fixed-icons .linkedin { background: #0077B5; }
+.fixed-icons .github { background: #24292e; }
+.fixed-icons .whatsapp { background: #25D366; }
+.fixed-icons .resume { background: #6C63FF; }
+
+</style>
+</head>
+<body dir="ltr">
+  <!-- Navigation Tabs -->
+  <nav>
+    <ul>
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+      <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+      <li><a href="#achievements" data-i18n="nav.achievements">Achievements</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="hero-text">
+      <h1 data-i18n="hero.name">أحمد سعيد إبراهيم علي</h1>
+      <h2 data-i18n="hero.title">مهندس إلكترونيات واتصالات – طيار ROV – محلل بيانات</h2>
+      <p data-i18n="hero.subtitle">أحول البيانات والتقنية إلى رؤى قابلة للتنفيذ وحلول موثوقة.</p>
+      <a href="#contact" class="btn" data-i18n="hero.hire">وظفني</a>
+      <button id="translateBtn" class="btn" data-i18n-button>🇬🇧 English</button>
+      <!-- Social Icons in Hero -->
+      <div class="social-icons">
+        <a href="mailto:Engineer.Ahmed.Said.Ibrahim@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/ahmed-said-ibrahim-aly" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Ah-Said" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://wa.me/201225030338" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="cv.pdf" target="_blank" title="Resume" data-i18n="nav.resume"><i class="fas fa-file-alt"></i></a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <a href="profile.jpg" target="_blank"><img src="profile.jpg" alt="Ahmed Said portrait"></a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2 class="section-title" data-i18n="about.title">عني</h2>
+    <p class="about-text" data-i18n="about.text">
+      مهندس اتصالات وإلكترونيات بخبرة تزيد عن 15 عامًا في صيانة واستكشاف أنظمة الاتصالات والأجهزة الإلكترونية والبنية التحتية للمراقبة. طيار ROV متمرس بخبرة عملية في الأنظمة تحت البحر. حاليًا أطور مهاراتي في تحليل البيانات باستخدام Excel وSQL وPython وPower BI. شغوف بدمج الخبرة الهندسية والرؤى المستندة إلى البيانات لتقديم حلول تعزز العمليات واتخاذ القرار.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2 class="section-title" data-i18n="skills.title">المهارات والأدوات</h2>
+    <div class="skills-grid">
+      <div class="card">
+        <h3 data-i18n="skills.item1.h">تحليل البيانات</h3>
+        <p data-i18n="skills.item1.p">Excel, Power Query, Power Pivot, Power BI, Tableau</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="skills.item2.h">البرمجة وقواعد البيانات</h3>
+        <p data-i18n="skills.item2.p">MS SQL Server, Python</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="skills.item3.h">الهندسة والصيانة</h3>
+        <p data-i18n="skills.item3.p">الهيدروليك، الإلكترونيات، الميكانيكا · فحص أصول تحت البحر – إرشادات IMCA</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="skills.item4.h">اللغات</h3>
+        <p data-i18n="skills.item4.p">العربية (اللغة الأم)، الإنجليزية (ممتاز)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2 class="section-title" data-i18n="projects.title">المشاريع</h2>
+    <div class="projects-container">
+      <div class="card project-card">
+        <h3><a href="Sales & Profit project.xlsx" target="_blank" data-i18n="projects.item1.h">لوحة مبيعات وأرباح</a></h3>
+        <p data-i18n="projects.item1.p1"><strong>الهدف:</strong> عرض تفاعلي للمبيعات والأرباح والعملاء والمرتجعات.</p>
+        <p data-i18n="projects.item1.p2"><strong>الأدوات:</strong> Power BI, Excel</p>
+        <p data-i18n="projects.item1.p3"><strong>الدور:</strong> محلل بيانات (تصميم، بناء، تحسين)</p>
+        <p data-i18n="projects.item1.p4"><strong>النتيجة:</strong> رؤى واضحة حسب المنطقة وفئة المنتج والمؤشرات.</p>
+        <a href="dashboard.jpg" target="_blank"><img src="dashboard.jpg" alt="Sales & Profit Dashboard"></a>
+      </div>
+      <div class="card project-card">
+        <h3><a href="Customer Insights project.xlsx" target="_blank" data-i18n="projects.item2.h">لوحة رؤى العملاء</a></h3>
+        <p data-i18n="projects.item2.p1"><strong>الهدف:</strong> تحليل سلوك العملاء وعادات الإنفاق والديموغرافيا.</p>
+        <p data-i18n="projects.item2.p2"><strong>الأدوات:</strong> Power BI, Excel</p>
+        <p data-i18n="projects.item2.p3"><strong>الدور:</strong> تنظيف البيانات، النمذجة، التصور</p>
+        <p data-i18n="projects.item2.p4"><strong>النتيجة:</strong> رؤى عملية لدعم القرارات الاستراتيجية.</p>
+        <a href="ee46ecfc-f34a-4eb1-85c8-7490e867118d.jpg" target="_blank"><img src="ee46ecfc-f34a-4eb1-85c8-7490e867118d.jpg" alt="Customer Insights Dashboard"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" class="achievements">
+    <h2 class="section-title" data-i18n="achievements.title">الإنجازات والشهادات</h2>
+    <div class="certificates-grid">
+      <div class="card"><h3 data-i18n="achievements.item1.h">طيار ROV تقني – المستوى الثاني</h3><p data-i18n="achievements.item1.p">2024–2027</p></div>
+      <div class="card"><h3 data-i18n="achievements.item2.h">شهادة BOSIET</h3><p data-i18n="achievements.item2.p">2024–2028</p></div>
+      <div class="card"><h3 data-i18n="achievements.item3.h">الفحص الطبي البحري OGUK</h3><p data-i18n="achievements.item3.p">2024</p></div>
+      <div class="card"><h3 data-i18n="achievements.item4.h">شهادات Cisco CCNA / CCNP</h3><p data-i18n="achievements.item4.p">2008–2009</p></div>
+      <div class="card"><h3 data-i18n="achievements.item5.h">تخصص تحليل البيانات</h3><p data-i18n="achievements.item5.p">DEPI – 2025</p></div>
+      <div class="card"><h3 data-i18n="achievements.item6.h">دورات أخرى</h3><p data-i18n="achievements.item6.p">ICDL, ISO 9001, OHSAS 18001, صيانة الكمبيوتر</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title" data-i18n="contact.title">التواصل</h2>
+    <div class="social-icons">
+      <a href="mailto:Engineer.Ahmed.Said.Ibrahim@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/ahmed-said-ibrahim-aly" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/Ah-Said" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="tel:+201225030338" title="Phone"><i class="fas fa-phone"></i></a>
+    </div>
+  </section>
+
+  <!-- Fixed Social Icons -->
+  
+<div class="fixed-icons">
+  <a href="mailto:Engineer.Ahmed.Said.Ibrahim@gmail.com" title="Email" class="icon email"><i class="fas fa-envelope"></i></a>
+  <a href="https://www.linkedin.com/in/ahmed-said-ibrahim-aly" target="_blank" title="LinkedIn" class="icon linkedin"><i class="fab fa-linkedin"></i></a>
+  <a href="https://github.com/Ah-Said" target="_blank" title="GitHub" class="icon github"><i class="fab fa-github"></i></a>
+  <a href="https://wa.me/201225030338" target="_blank" title="WhatsApp" class="icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+  <a href="cv.pdf" target="_blank" title="Resume" class="icon resume"><i class="fas fa-file-alt"></i></a>
+</div>
+
+
+  <footer>
+    <p data-i18n="footer.copy">© 2025 أحمد سعيد إبراهيم علي. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <a href="https://wa.me/201225030338" target="_blank" class="whatsapp-btn" data-i18n="cta.whatsapp">💬 تواصل عبر واتساب</a>
+
+  <script>
+    const dict = {
+      ar: {
+        "meta.title": "أحمد سعيد | محلل بيانات حر",
+        "hero.name": "أحمد سعيد إبراهيم علي",
+        "hero.title": "مهندس إلكترونيات واتصالات – طيار ROV – محلل بيانات",
+        "hero.subtitle": "أحول البيانات والتقنية إلى رؤى قابلة للتنفيذ وحلول موثوقة.",
+        "hero.hire": "وظفني",
+        "nav.about": "عني",
+        "nav.skills": "المهارات",
+        "nav.projects": "المشاريع",
+        "nav.achievements": "الإنجازات",
+        "nav.contact": "التواصل",
+        "nav.resume": "السيرة الذاتية",
+
+        "about.title": "عني",
+        "about.text": "مهندس اتصالات وإلكترونيات بخبرة تزيد عن 15 عامًا في صيانة واستكشاف أنظمة الاتصالات والأجهزة الإلكترونية والبنية التحتية للمراقبة. طيار ROV متمرس بخبرة عملية في الأنظمة تحت البحر. حاليًا أطور مهاراتي في تحليل البيانات باستخدام Excel وSQL وPython وPower BI. شغوف بدمج الخبرة الهندسية والرؤى المستندة إلى البيانات لتقديم حلول تعزز العمليات واتخاذ القرار.",
+        "skills.title": "المهارات والأدوات",
+        "skills.item1.h": "تحليل البيانات",
+        "skills.item1.p": "Excel, Power Query, Power Pivot, Power BI, Tableau",
+        "skills.item2.h": "البرمجة وقواعد البيانات",
+        "skills.item2.p": "MS SQL Server, Python",
+        "skills.item3.h": "الهندسة والصيانة",
+        "skills.item3.p": "الهيدروليك، الإلكترونيات، الميكانيكا · فحص أصول تحت البحر – إرشادات IMCA",
+        "skills.item4.h": "اللغات",
+        "skills.item4.p": "العربية (اللغة الأم)، الإنجليزية (ممتاز)",
+        "projects.title": "المشاريع",
+        "projects.item1.h": "لوحة مبيعات وأرباح",
+        "projects.item1.p1": "الهدف: عرض تفاعلي للمبيعات والأرباح والعملاء والمرتجعات.",
+        "projects.item1.p2": "الأدوات: Power BI, Excel",
+        "projects.item1.p3": "الدور: محلل بيانات (تصميم، بناء، تحسين)",
+        "projects.item1.p4": "النتيجة: رؤى واضحة حسب المنطقة وفئة المنتج والمؤشرات.",
+        "projects.item2.h": "لوحة رؤى العملاء",
+        "projects.item2.p1": "الهدف: تحليل سلوك العملاء وعادات الإنفاق والديموغرافيا.",
+        "projects.item2.p2": "الأدوات: Power BI, Excel",
+        "projects.item2.p3": "الدور: تنظيف البيانات، النمذجة، التصور",
+        "projects.item2.p4": "النتيجة: رؤى عملية لدعم القرارات الاستراتيجية.",
+        "achievements.title": "الإنجازات والشهادات",
+        "achievements.item1.h": "طيار ROV تقني – المستوى الثاني",
+        "achievements.item1.p": "2024–2027",
+        "achievements.item2.h": "شهادة BOSIET",
+        "achievements.item2.p": "2024–2028",
+        "achievements.item3.h": "الفحص الطبي البحري OGUK",
+        "achievements.item3.p": "2024",
+        "achievements.item4.h": "شهادات Cisco CCNA / CCNP",
+        "achievements.item4.p": "2008–2009",
+        "achievements.item5.h": "تخصص تحليل البيانات",
+        "achievements.item5.p": "DEPI – 2025",
+        "achievements.item6.h": "دورات أخرى",
+        "achievements.item6.p": "ICDL, ISO 9001, OHSAS 18001, صيانة الكمبيوتر",
+        "contact.title": "التواصل",
+        "contact.emailLabel": "البريد:",
+        "contact.linkedinLabel": "لينكدإن:",
+        "contact.githubLabel": "جيت هب:",
+        "contact.phoneLabel": "الهاتف:",
+        "footer.copy": "© 2025 أحمد سعيد إبراهيم علي. جميع الحقوق محفوظة.",
+        "cta.whatsapp": "💬 تواصل عبر واتساب",
+        "__toggle.other": "🇬🇧 English"
+      },
+      en: {
+        "meta.title": "Ahmed Said | Data Analyst Freelancer",
+        "hero.name": "Ahmed Said Ibrahim Aly",
+        "hero.title": "Electronics & Communications Engineer – ROV Pilot – Data Analysis Specialist",
+        "hero.subtitle": "Transforming data and technology into actionable insights and reliable solutions.",
+        "hero.hire": "Hire Me",
+        "nav.about": "About",
+        "nav.skills": "Skills",
+        "nav.projects": "Projects",
+        "nav.achievements": "Achievements",
+        "nav.contact": "Contact",
+        "nav.resume": "Resume",
+
+        "about.title": "About Me",
+        "about.text": "Experienced Communications and Electronics Engineer with 15+ years in maintaining and troubleshooting communication systems, electronic devices, and surveillance infrastructure. Skilled ROV Pilot-Technician with hands-on subsea experience. Currently expanding into Data Analysis with strong skills in Excel, SQL, Python, and Power BI. Passionate about combining engineering expertise with data‑driven insights to improve operations and decision‑making.",
+        "skills.title": "Skills & Tools",
+        "skills.item1.h": "Data Analytics",
+        "skills.item1.p": "Excel, Power Query, Power Pivot, Power BI, Tableau",
+        "skills.item2.h": "Programming & Databases",
+        "skills.item2.p": "MS SQL Server, Python",
+        "skills.item3.h": "Engineering & Maintenance",
+        "skills.item3.p": "Hydraulic, Electronic & Mechanical · Subsea Asset Inspection – IMCA Guidelines",
+        "skills.item4.h": "Languages",
+        "skills.item4.p": "Arabic (Native), English (Excellent)",
+        "projects.title": "Projects",
+        "projects.item1.h": "Sales & Profit Dashboard",
+        "projects.item1.p1": "Purpose: Interactive visualization of sales, profits, customers, and returns.",
+        "projects.item1.p2": "Tools: Power BI, Excel",
+        "projects.item1.p3": "Role: Data Analyst (designed, built, optimized)",
+        "projects.item1.p4": "Outcome: Clear insights by region, product category, and KPIs.",
+        "projects.item2.h": "Customer Insights Dashboard",
+        "projects.item2.p1": "Purpose: Analyzed customer behavior, spending, and demographics.",
+        "projects.item2.p2": "Tools: Power BI, Excel",
+        "projects.item2.p3": "Role: Data cleaning, modeling, visualization",
+        "projects.item2.p4": "Outcome: Actionable insights to support strategy.",
+        "achievements.title": "Achievements & Certificates",
+        "achievements.item1.h": "ROV Pilot-Technician Grade II",
+        "achievements.item1.p": "2024–2027",
+        "achievements.item2.h": "BOSIET Certification",
+        "achievements.item2.p": "2024–2028",
+        "achievements.item3.h": "OGUK Offshore Medical",
+        "achievements.item3.p": "2024",
+        "achievements.item4.h": "Cisco CCNA / CCNP Certificates",
+        "achievements.item4.p": "2008–2009",
+        "achievements.item5.h": "Data Analytics Specialization",
+        "achievements.item5.p": "DEPI – 2025",
+        "achievements.item6.h": "Other Courses",
+        "achievements.item6.p": "ICDL, ISO 9001, OHSAS 18001, Computer Maintenance",
+        "contact.title": "Contact",
+        "contact.emailLabel": "Email:",
+        "contact.linkedinLabel": "LinkedIn:",
+        "contact.githubLabel": "GitHub:",
+        "contact.phoneLabel": "Phone:",
+        "footer.copy": "© 2025 Ahmed Said Ibrahim Aly. All rights reserved.",
+        "cta.whatsapp": "💬 Chat on WhatsApp",
+        "__toggle.other": "🇸🇦 العربية"
+      }
+    };
+
+    const translateBtn = document.querySelector("[data-i18n-button]");
+
+    function applyLanguage(lang) {
+      // Update dir and lang
+      document.documentElement.lang = lang;
+      document.body.dir = (lang === "ar") ? "rtl" : "ltr";
+
+      // Replace text for all marked nodes
+      document.querySelectorAll("[data-i18n]").forEach(node => {
+        const key = node.getAttribute("data-i18n");
+        if (dict[lang] && dict[lang][key]) {
+          node.textContent = dict[lang][key];
+        }
+      });
+
+      // Button always shows the *other* language
+      translateBtn.textContent = dict[lang]["__toggle.other"];
+    }
+
+    // Toggle logic
+    let currentLang = "en"; // default English
+    translateBtn.addEventListener("click", () => {
+      currentLang = (currentLang === "ar") ? "en" : "ar";
+      applyLanguage(currentLang);
+    });
+
+    // Initialize Arabic texts on load to ensure consistency
+    document.addEventListener("DOMContentLoaded", () => applyLanguage(currentLang));
+  </script>
+</body>
+</html>
